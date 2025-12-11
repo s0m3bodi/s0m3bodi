@@ -1,7 +1,5 @@
-## Hi there 👋
-
+# About me
 <!--
-**s0m3bodi/s0m3bodi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -14,3 +12,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<p>I'm currently working on building a basic snake game 🐍<br>
+and I am trying to learn more about basic python!</p>
