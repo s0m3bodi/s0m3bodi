@@ -13,5 +13,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p>I'm currently working on building a basic snake game 🐍<br>
-and I am trying to learn more about basic python!</p>
+<p>I'm currently working on building a path finder using different algorithms🧩<br>
+and I am trying to learn more about python!</p>
